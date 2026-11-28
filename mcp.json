@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sway": {
+      "url": "https://app.getsway.ai/api/mcp"
+    }
+  }
+}

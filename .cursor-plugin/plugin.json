@@ -1,0 +1,13 @@
+{
+  "name": "sway",
+  "displayName": "Sway",
+  "version": "0.1.0",
+  "description": "See which brands ChatGPT, Google AI Overviews, Perplexity and Claude name instead of yours, get the fix, and check it worked.",
+  "author": {
+    "name": "Sway",
+    "email": "support@getsway.ai"
+  },
+  "license": "MIT",
+  "keywords": ["ai-visibility", "geo", "seo", "ai-search", "chatgpt", "perplexity", "mcp"],
+  "logo": "assets/logo.svg"
+}
