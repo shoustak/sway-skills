@@ -20,7 +20,8 @@ In our own test (12 fresh ChatGPT chats, 4 buying questions, 1 Dec 2026), 11 of 
    - ChatGPT: open a Temporary chat (top right), paste the question, copy the answer. New temporary chat for each run, so memory and past chats do not bias it.
    - Repeat in any other engine they care about (Claude, Gemini, Perplexity, Google AI Mode).
    - Paste the answers back.
-   If you do have a way to query an engine directly, use fresh sessions and say which engine and date.
+   - Claude can be asked automatically if the `claude` command is on PATH. Use the collector that ships with the sway-audit skill in this same plugin (`../sway-audit/scripts/ask_claude.py` from this skill's folder): save the questions as `{"questions": [{"id": "Q01", "text": "..."}]}` and run `python3 <path>/ask_claude.py --questions shortlist/questions.json --out shortlist/answers/claude --runs 3`. Each run is a clean session with a plain assistant prompt and web search on, like the Claude app, and it saves the searches Claude ran and the pages it cited. Do not start your own `claude -p` sessions: Claude Code's default prompt and tool settings make answers unlike the app's.
+   If you query any other engine directly, use fresh sessions and say which engine and date.
 
 3. **Tally.** For each question: the brands named, in order, per run. Then:
    - The user's brand: named in x of 15 answers, and the best position.

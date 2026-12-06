@@ -1,0 +1,11 @@
+{
+  "name": "sway",
+  "version": "0.2.0",
+  "description": "A free AI visibility audit for your site: the questions buyers ask AI, who gets recommended instead of you, why, and a ranked fix list with the evidence for each fix",
+  "author": {
+    "name": "Sway",
+    "url": "https://getsway.ai"
+  },
+  "homepage": "https://github.com/shoustak/sway-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sway",
+  "description": "Free AI visibility skills from Sway: audit whether ChatGPT, Claude, Perplexity and Google AI recommend you, and what to fix first",
+  "owner": {
+    "name": "Sway",
+    "url": "https://getsway.ai"
+  },
+  "plugins": [
+    {
+      "name": "sway",
+      "source": "./",
+      "description": "A free AI visibility audit for your site: the questions buyers ask AI, who gets recommended instead of you, why, and a ranked fix list with the evidence for each fix",
+      "license": "MIT",
+      "homepage": "https://github.com/shoustak/sway-skills"
+    }
+  ]
+}
